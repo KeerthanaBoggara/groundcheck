@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Fully supported | Order delivery policy",
+    "reference": "Standard delivery takes 5 business days. Delivery is free for orders above ₹999. Customers can track orders using their order ID.",
+    "answer": "Delivery is free for orders above ₹999. Standard delivery takes 5 business days. Customers can track orders using their order ID."
+  },
+  {
+    "name": "Completely unsupported | Product warranty policy",
+    "reference": "Electronic products include a 1 year warranty. The warranty covers manufacturing defects.",
+    "answer": "Customers receive free annual maintenance. Accidental damage is covered. International warranty service is available."
+  },
+  {
+    "name": "Partially supported | Refund policy",
+    "reference": "Customers can request a refund within 15 days. Refunds are issued to the original payment method. Refund processing takes 7 business days.",
+    "answer": "Refunds are issued to the original payment method. Customers receive bonus reward points with every refund. Refund processing takes 2 business days."
+  },
+  {
+    "name": "Missing required facts | Product replacement policy",
+    "reference": "Damaged products are eligible for replacement within 7 days. Customers must provide photographs of the damaged product. The original invoice is required.",
+    "answer": "Damaged products are eligible for replacement within 7 days."
+  }
+]
